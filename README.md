@@ -1,6 +1,6 @@
 # symfony_geo
 
-Version: 10.0.4
+Version: 10.0.5
 
 Geo helpers for Symfony
 

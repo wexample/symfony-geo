@@ -4,7 +4,7 @@ domains: []
 git:
   publication_strategy: main_push
 global:
-  name: symfony_geo
+  name: symfony-geo
   type: app
   version: 11.0.1
 wex:

@@ -1,6 +1,6 @@
-# symfony_geo
+# symfony-geo
 
-Version: 11.0.1
+Version: 11.0.2
 
 Geo helpers for Symfony
 
